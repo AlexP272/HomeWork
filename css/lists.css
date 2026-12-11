@@ -1,0 +1,101 @@
+
+body{
+    background-color: darkgreen
+}
+h1{
+    text-align: center;
+}
+ul {
+    color: orange ;
+}
+ol {
+    color: rgb(158, 225, 236);
+}
+dl{
+    color: magenta;
+}
+
+#circle{
+    list-style-type: circle;
+}
+#square{
+    list-style-type: square;
+}
+#decimal{
+    list-style-type: decimal;
+}
+#disc{
+    list-style-type: disc;
+}
+#upper-roman{
+    list-style-type: upper-roman;
+}
+.custom-list1{
+        list-style: none;
+    padding-left: 0;
+}
+.custom-list1 li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 8px;
+}
+
+.custom-list1 li::before {
+    position: absolute;
+    left: 0;
+}
+
+.custom-list1 li:nth-child(1)::before {
+    content: "\1F34E"; /* Яблуко */
+}
+
+.custom-list1 li:nth-child(2)::before {
+    content: "\1F350"; /* Груша */
+}
+
+.custom-list1 li:nth-child(3)::before {
+    content: "\1F347"; /* Виноград */
+}
+
+.custom-list1 li:nth-child(4)::before {
+    content: "\1F352"; /* Вишня */
+}
+
+.custom-list1 li:nth-child(5)::before {
+    content: "\1F34C"; /* Банан */
+}
+
+
+
+
+.custom-list3 li::before {
+    content: "*";
+    position: absolute;
+    left: 0;
+    color: #91f58c;
+    font-weight: bold;
+}
+
+.custom-list2 {
+    list-style: none;
+    padding-left: 0;
+}
+
+.custom-list2 li {
+    position: relative;
+    padding-left: 30px;
+}
+
+.custom-list2 li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 2px;
+
+    width: 20px;      /* ширина маркера */
+    height: 20px;     /* висота маркера */
+
+    background-image: url("images/img_li.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}

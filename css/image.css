@@ -1,0 +1,79 @@
+body {
+    background-color: aquamarine;
+    background-image: url("https://images.hitpaw.com/topics/gif-tips/2ull-transparent-gif.gif");
+    background-size: 300px;
+    background-repeat: no-repeat;
+    background-position: 100% 100%;
+    background-attachment: fixed ;
+}
+
+.p-bg {
+    font-size: 0.8in;
+    color: darkblue;
+    background-image: url("https://png.pngtree.com/thumb_back/fh260/background/20231227/pngtree-aesthetic-backdrop-featuring-a-delicate-light-blue-watercolor-texture-image_13897547.png");
+    background-size: cover;
+}
+
+div {
+    height: 500px;
+    width: 500px;
+    border-width: 30px;
+}
+#d1 {
+    background-image: linear-gradient(rgba(224, 234, 41, 0.402), rgba(183, 13, 13, 0.5)), url("https://i.pinimg.com/736x/d6/20/33/d62033ee49601c7b4b7d886b3d09dfe9.jpg");
+    border-style: ridge;
+    border-color: darkslateblue;
+}
+#d2 {
+    border-radius: 50%;
+    background-image: url("https://thumbs.dreamstime.com/b/wood-textured-backgrounds-tuscany-landscape-37140255.jpg");
+    border-style: solid;
+    border-image: linear-gradient(red, blue) 30;
+}
+#img1 {
+    width: 10%;
+    display: block;
+    margin: auto;
+    border-radius: 40%;
+    box-shadow: 0px 0px 50px gray;
+}
+#img2 {
+    width: 50%;
+    display: block;
+    margin: auto;
+    border: 5px solid navy;
+    border-radius: 20px;
+    box-shadow: 3px 3px 12px black;
+}
+#multi-bg {
+    width: 50%;
+    height: 250px;
+    margin: 20px auto;
+
+    background-image:
+        url("../images/photo1.jpg"),
+        url("../images/photo2.jpg"),
+        url("../images/texture.png");
+
+    background-size:
+        150px 150px,
+        150px 150px,
+        cover;
+
+    background-repeat:
+        no-repeat,
+        no-repeat,
+        no-repeat;
+
+    background-position:
+        left top,
+        right bottom,
+        center;
+
+    border-radius: 25px;
+    box-shadow: 0 0 15px black;
+
+    color: white;
+    font-size: 24px;
+    padding-top: 100px;
+}

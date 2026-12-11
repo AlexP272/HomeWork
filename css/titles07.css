@@ -1,0 +1,74 @@
+body{
+    padding: 20px 50px;
+}
+h1{
+    text-align: center;
+    color: darkblue;
+    background: linear-gradient(to right, lightblue, white);
+    padding: 15px;
+    border: 3px solid navy;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 3px gray;
+}
+h2{
+    color: darkgreen;
+    border-left: 6px solid green;
+    padding-left: 10px;
+    background-color: #f0fff0;
+    font-style: italic;
+}
+p{
+    line-height: 24px;
+    text-indent: 24px;
+    text-align: justify;
+    word-spacing: 5px;
+    font-size: 1.3em;
+}
+ul{
+    list-style-type: square;
+}
+ul li{
+    color: navy;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    padding-left: 5px;
+}
+ul li ul{
+    list-style-type: circle;
+    margin-top: 5px;
+}
+ul li ul li{
+    color: darkgreen;
+    font-size: 16px;
+    font-weight: normal;
+    font-style: italic;
+}
+.figr, .figl{
+    margin: 20px;
+    padding: 10px;
+    border: solid 1px purple;
+}
+figcaption{
+    font-family: 'Times New Roman', Times, serif;
+    color: darkslategrey;
+}
+.figr{
+    float: right;
+}
+.figr img{
+    width: 400px;
+}
+.figl{
+    float: left;
+}
+.figl img{
+    width: 300px;
+}
+.gazeta{
+    columns: 3;
+    column-gap: 100px;
+    column-rule: 2px solid gray;
+}

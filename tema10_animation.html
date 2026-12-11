@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема 10 marquee та css властивості animation</title>
+    <link rel="stylesheet" href="css/animation.css">
+
+</head>
+<body>
+
+<h1 id="top">Ми вивчаємо marquee та css властивості animation</h1>
+
+<marquee behavior="scroll" direction="left" scrollamount="6">
+  Звичайний біжучий рядок тексту!
+</marquee>
+
+<marquee behavior="alternate" direction="right" scrollamount="8" onmouseover="this.stop();" onmouseout="this.start();">
+  Текст відбивається від країв і зупиняється при наведенні миші.
+<small>В різних браузерах поведінка різна</small>
+</marquee>
+
+
+<!--
+• behavior — тип руху (scroll — прокрутка, alternate — туди-сюди, slide — доїхати і зупинитися).
+• scrollamount — швидкість руху.
+-->
+
+<div class="marquee-container">
+  <div class="marquee-text">Сучасний плавний біжучий рядок на чистому CSS! Зупиняється при наведенні миші</div>
+</div>
+
+
+<div class="pulse-box">Акція!</div>
+
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Тема2</title>
+<style>
+div {
+display: inline-block;
+border: 1px solid grey;
+margin: 5px;
+width: 320px;
+height: 180px;
+color: white;
+}
+
+.boxlr {
+background: linear-gradient(to right, blue,red);
+}
+.boxll {
+background: linear-gradient(to left, blue,red);
+}
+.boxlt { 
+background: linear-gradient(to top, blue,red);
+}
+.boxlb { 
+background: linear-gradient(to bottom, blue,red);
+}
+
+.boxl45 {
+background: linear-gradient(45deg, blue,red);
+}
+
+.boxl3r {
+background: linear-gradient(to right, red, green, blue);
+}
+
+.boxl3t {
+background: linear-gradient(to top, red, green, blue);
+}
+
+.boxls {
+background: linear-gradient(to right, red 0%, blue 50%);
+}
+
+.boxrc {
+background: radial-gradient(circle, red, blue);
+}
+
+.boxre {
+background: radial-gradient(ellipse, red, blue);
+}
+
+.boxrct {
+background: radial-gradient(circle at top, red, blue);
+}
+
+.boxrcb {
+background: radial-gradient(circle at bottom, red, blue);
+}
+
+
+.boxc {
+background: conic-gradient(red, yellow, green, red);
+}
+
+.boxcf {
+background: conic-gradient(from 0deg, red, blue);
+}
+
+.boxctl {
+background: conic-gradient(at center, red, green, blue);
+
+}
+
+.boxcg {
+width: 180px;
+border-radius: 50%;
+background: conic-gradient(red 0deg 120deg,green 120deg 270deg, blue 270deg 360deg);
+text-align: center;     /* по вертикалі */
+}
+
+.boxrlg {
+background: repeating-linear-gradient(45deg, red, red 10px, blue 10px, blue 20px);
+}
+
+.boxrlg1 {
+background: repeating-linear-gradient(to right, red, red 10px, blue 10px, blue 20px);
+}
+
+.boxrlg2 {
+background: repeating-linear-gradient(to bottom, green, green 15px, yellow 15px, yellow 30px);
+}
+
+
+.boxrlg3 {
+background: repeating-linear-gradient(45deg, #333, #333 10px, grey 10px, grey 20px);
+}
+
+.boxrrgc1 {
+background: repeating-radial-gradient(circle, red, red 10px, blue 10px, blue 20px);
+}
+
+.boxrrgc2 {
+background: repeating-radial-gradient(circle at center, grey, red 20px, blue 20px, red 40px);
+}
+
+.boxrcgf1 {
+background: repeating-conic-gradient(from 0deg, black 0deg 15deg, blue 15deg 30deg);
+}
+
+.boxrcgf2 {
+background: repeating-conic-gradient(from 0deg, red 0deg 30deg, blue 30deg 60deg);
+}
+
+
+</style>
+</head>
+<body>
+
+<div class="boxlr">
+linear-gradient right
+</div>
+
+<div class="boxll">
+linear-gradient left
+</div>
+
+<div class="boxlt">
+linear-gradient top
+</div>
+
+<div class="boxlb">
+linear-gradient bottom
+</div>
+
+<div class="boxl45">
+linear-gradient 45deg
+</div>
+
+<div class="boxl3r">
+linear-gradient 3color right
+</div>
+
+<div class="boxl3t">
+linear-gradient 3color top
+</div>
+
+
+<div class="boxls">
+linear-gradient stop
+</div>
+<br>
+
+
+<div class="boxrc">
+radial-gradient circle
+</div>
+
+<div class="boxrct">
+radial-gradient circle at top
+</div>
+
+<div class="boxrcb">
+radial-gradient circle at bottom
+</div>
+
+<div class="boxre">
+radial-gradient ellipse
+</div>
+
+<br>
+
+<div class="boxc">
+conic-gradient
+</div>
+
+<div class="boxcf">
+conic-gradient from
+</div>
+
+<div class="boxctl">
+conic-gradient center
+</div>
+
+<div class="boxcg">
+<br>
+    conic-gradient 
+</div>
+
+<br>
+
+<div class="boxrlg">
+repeating-linear-gradient
+</div>
+
+<div class="boxrlg1">
+repeating-linear-gradient
+</div>
+
+<div class="boxrlg2">
+repeating-linear-gradient
+</div>
+
+<div class="boxrlg3">
+repeating-linear-gradient
+</div>
+
+<div class="boxrrgc1"> 
+repeating-radial-gradient circle
+</div>
+<div class="boxrrgc2"> 
+repeating-radial-gradient circle
+</div>
+
+<div class="boxrcgf1"> 
+repeating-conic-gradient from
+</div>
+<div class="boxrcgf2"> 
+repeating-conic-gradient from
+</div>
+
+
+
+</body>
+</html>

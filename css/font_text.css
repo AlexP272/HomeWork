@@ -1,0 +1,54 @@
+body {
+    background-color: darkolivegreen;
+    padding: 20px;
+}
+
+p{
+    font-size: 50px;
+}
+
+.p1 {
+    color: greenyellow;
+    background-color:blue;
+}
+
+.p2 {
+    font-family: 'Pacifico', cursive;
+}
+.p3{
+    font-family: 'Roboto', sans-serif;
+}
+
+.p4 {
+    color: rgb(40, 0, 201);
+}
+span {
+    color: red;
+    font-weight: bold;
+    text-decoration: underline;
+    text-shadow: 1px 1px 2px orange;
+}
+.p5{
+    line-height: 35px;
+    background-color: darkgoldenrod;
+}
+.p6{
+    line-height: 75px;
+    background-color: darkgoldenrod;
+}
+.p7{
+    font-family: "Bad Script", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+.p8{
+    font-family: "Rubik Doodle Shadow", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+.p9{
+    font-family: "Rubik Scribble", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    text-shadow: 3px 3px 5px blue;
+}

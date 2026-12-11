@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тема9 Форми</title>
+    <link rel="stylesheet" href="css/forms.css">
+
+<script>
+
+function readform1(){
+    let f=document.getElementById('form1');
+    let r=document.getElementById('result1');
+    let result='';
+    result+='<div class="row"><span class="spanlabel">First name:</span>';
+    if (f.fname.value!='enter your first name' && f.fname.value.trim()!='') {
+	result+=' <input type="text" value="' + f.fname.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No firs name" disabled></div>';
+    }
+
+    result+='<div class="row"><span class="spanlabel">Last name:</span>';
+    if (f.lname.value!='enter your last name' && f.lname.value.trim()!='') {
+	result+=' <input type="text" value="' + f.lname.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No last name" disabled></div>';
+    }
+
+    result+='<div class="row"><span class="spanlabel">Your age:</span>';
+    if (f.age.value !='') {
+	result+=' <input type="text" value="' + f.age.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No age" disabled></div>';
+    }
+
+    result+='<div class="row"><span class="spanlabel">Your gender:</span>';
+    if (f.gender.value!='') {
+	result+=' <input type="text" value="' + f.gender.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No gender" disabled></div>';
+    }
+
+    let checks = f.querySelectorAll('input[name="f1check"]:checked');
+    let tcheck = '';
+    for(let c of checks){
+	tcheck += ' <input type="text" value="'+ c.value + '" size="2" disabled>';
+    }
+    if (tcheck != '') {
+	result+='<div class="row"><span class="spanlabel">languages:</span>' + tcheck + '</div>';
+    }
+    else {
+	result+='<div class="row"><span class="spanlabel">languages:</span> <input type="text" style="color:red" value="No languages" disabled></div>';
+    }
+
+//    if (f.textarea.value.trim()!='') {
+//	result+='<div class="row"><p>Your wishes:</p><textarea>' + f.textarea.value + '</textarea></div>';
+//    }
+
+    const Text = f.textarea.value.trim().replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    if (Text!='') {
+	result+='<div class="row"><p>Your wishes:</p><textarea readonly>' + Text + '</textarea></div>';
+    }
+
+
+    r.innerHTML=result;
+}
+
+function readform2(){
+    let f=document.getElementById('form2');
+    let r=document.getElementById('result2');
+    let result='';
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    result+='<div class="row"><span class="spanlabel">Your name:</span>';
+    if (f.fname.value.trim() != '') {
+	result+=' <input type="text" value="' + f.fname.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No name" disabled></div>';
+    }
+    result+='<div class="row"><span class="spanlabel">Your email:</span>';
+    if (f.email.value.trim() != '' && emailRegex.test(f.email.value.trim())) {
+	result+=' <input type="text" value="' + f.email.value + '" disabled></div>';
+    }
+    else {
+	result+=' <input type="text" style="color:red" value="No email" disabled></div>';
+    }
+
+    let checks = f.querySelectorAll('input[name="f2check"]:checked');
+    let tcheck = '';
+    for(let c of checks){
+	tcheck += ' <input type="text" value="'+ c.value + '" size="3" disabled>';
+    }
+    if (tcheck != '') {
+	result+='<div class="row"><span class="spanlabel">Subscription:</span>' + tcheck + '</div>';
+    }
+    else {
+	result+='<div class="row"><span class="spanlabel">Subscription:</span> <input type="text" style="color:red" value="No subscription" disabled></div>';
+    }
+
+    r.innerHTML=result;
+}
+
+
+</script>
+
+</head>
+<body>
+
+<h1 id="top">Ми вивчаємо форми</h1>
+
+<div class="container">
+    <div class="divform">
+
+    <form name="form1" id="form1" action="javascript:readform1();">
+
+    <div class="row">
+    <span class="spanlabel"><label for="fname">First name:</label></span>
+    <input type="text" id="fname" name="fname" size="25" maxlength="30" value="enter your first name">
+    </div>
+
+    <div class="row">
+    <label for="lname">Last name:</label>
+    <input type="text" id="lname" name="lname" size="25" maxlength="30" value="enter your last name">
+    </div>
+
+    <div class="row">
+    <label for="age">Your age:</label>
+    <input type="number" id="age" name="age" size="3"  min="18" max="70" oninput="this.value=Math.min(70,Math.max(18,this.value))">
+    </div>
+
+    <div class="row">
+    <label>Your gender:</label>
+    <input type="radio" id="male" name="gender" value="male"> <label class="lg" for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female"> <label class="lg" for="female">Female</label>
+    </div>
+
+    <div class="row">
+    <p class="plng">What languages do you speak?</p>
+    <input type="checkbox" id="ua" name="f1check" value="ua"> <label for="ua" class="lchek1">UA</label>
+    <input type="checkbox" id="en" name="f1check" value="en"> <label for="en" class="lchek1">EN</label>
+    <input type="checkbox" id="de" name="f1check" value="de"> <label for="de" class="lchek1">DE</label>
+    <input type="checkbox" id="fr" name="f1check" value="fr"> <label for="fr" class="lchek1">FR</label>
+    <input type="checkbox" id="es" name="f1check" value="es"> <label for="es" class="lchek1">ES</label>
+    <input type="checkbox" id="ru" name="f1check" value="ru"> <label for="ru" class="lchek1">ru</label>
+    </div>
+
+    <div class="row">
+    <p class="plng">Your wishes.</p>
+    <textarea id="textarea" name="textarea"></textarea>
+    </div>
+
+    <div class="row row-center">
+    <input type="submit" value="Submit" class="button1">
+    <input type="reset" value="Reset" class="button1">
+    </div>
+
+    </form>
+    </div>
+    <div class="divresult" id="result1"></div>
+</div>
+
+
+<div class="container">
+    <div class="divform">
+    <form name="form2" id="form2" action="javascript:readform2();">
+
+    <div class="row">
+    <span class="spanlabel"><label for="name">Your name:</label></span>
+    <input type="text" id="fname" name="fname" size="25" maxlength="30" value="">
+    </div>
+
+    <div class="row">
+    <label for="lname">Your email:</label>
+    <input type="text" id="email" name="email" size="25" maxlength="30" value="">
+    </div>
+
+    <div class="row">
+    <p class="plng">Select subscription categories</p>
+    <input type="checkbox" id="html" name="f2check" value="html"> <label for="html" class="lchek2">HTML</label>
+    <input type="checkbox" id="css" name="f2check" value="css"> <label for="css" class="lchek2">CSS</label>
+    <input type="checkbox" id="js" name="f2check" value="js"> <label for="js" class="lchek2">JS</label>
+    <input type="checkbox" id="php" name="f2check" value="php"> <label for="php" class="lchek2">PHP</label>
+    <input type="checkbox" id="jv" name="f2check" value="jv"> <label for="jv" class="lchek2">JAVA</label>
+    </div>
+
+    <div class="row row-center">
+        <button type="submit" class="btn btn-submit">
+        <img src="https://icons-for-free.com/iff/png/512/bell-131979040779620190.png" alt="Subscribe">
+        <span>Subscribe</span>
+        </button>
+        <button type="reset" class="btn btn-reset">
+        <img src="https://icons-for-free.com/iff/png/512/clear-1324760548809648062.png" alt="Clear">
+        <span>Clear</span>
+        </button>
+    </div>
+
+    </form>
+    </div>
+    <div class="divresult" id="result2"></div>
+</div>
+
+</body>
+</html>

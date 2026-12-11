@@ -1,0 +1,62 @@
+body{
+    background-color: darkgreen;
+}
+p {
+    font-size: 50px;
+    color: gold;
+    text-align: center;
+}
+table{
+    font-size: 24px;
+    border: 5px double peru;
+    color: rgb(0, 0, 0);
+    border-collapse: collapse;
+    margin: auto;
+}
+th,td{
+    border: 2px solid peru ;
+    width: 200px;
+    height: 1cm;
+}
+tr:hover{
+    background-color: blueviolet;
+
+}
+td:hover{
+    background-image: url("rainbow.gif");
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+tr:nth-child(odd){
+    background-color: burlywood;
+}
+tr:nth-child(even){
+    background-color: salmon;
+}
+.mycell{
+    color: blue;
+    border: 3px dotted blue;
+    text-align: right;
+    vertical-align: bottom;
+}
+caption{
+    background: linear-gradient(to right, black, red, blue, yellow, aqua, gold, indigo, orange, hotpink, white);
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+}
+.mytb{
+    border: 1px solid blue;
+    border-collapse: collapse;
+    margin: auto;
+    margin-top: 50px;
+}
+.mytb td {
+    border: 1px solid black;
+    width: 80px;
+    height: 80px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: steelblue;
+}

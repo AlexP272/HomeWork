@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    padding: 0px 20px;
+    background-color: #f0fff0;
+}
+h1{
+    margin: 20px 0px;
+    text-align: center;
+    color: darkblue;
+}
+h1, .divform, .divresult{
+    background: linear-gradient(to right, lightblue, white);
+    padding: 15px;
+    border: 3px solid navy;
+    border-radius: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 3px gray;
+}
+
+.container {
+    display: flex;
+    margin-bottom: 20px;
+}
+.divform, .divresult{
+    width: 50%;
+}
+.divresult {
+    margin-left: 20px;
+}
+
+label, .spanlabel{
+    display: inline-block;
+    width: 210px;
+    font-weight: normal;
+    font-size: 24px;
+    font-style: italic;
+}
+.lg{
+    width: 100px;
+}
+.plng{
+    margin-bottom:5px;
+}
+.lchek1 {
+    width: 50px;
+}
+.lchek2 {
+    width: 75px;
+}
+
+input, label, p, textarea{
+    font-family: "Bona Nova", serif;
+    font-weight: normal;
+    font-size: 24px;
+    font-style: italic;
+}
+
+.row{
+    margin-bottom: 10px;
+}
+.row-center{
+    text-align:center;
+}
+.button1{
+    width:150px;
+    margin-left: 20px;
+    margin-right: 20px;
+    background: linear-gradient(to right, lightblue, white);
+    border: 2px solid navy;
+    border-radius: 10px;
+}
+.button1:hover{
+    background: linear-gradient(to right, white, lightblue);
+    transform: translate(2px, -2px);
+    font-weight: 700;
+}
+
+textarea {
+  width: 100%;             /* Ширина на весь батьківський блок */
+  height: 100px;           /* Замість атрибута rows */
+  box-sizing: border-box;  /* Щоб padding і border не розширювали поле за межі 100% */
+  resize: vertical;        /* Дозволяє тягнути поле лише по висоті (не ламаючи ширину) */
+  padding: 10px;
+}
+
+
+/* Базове оформлення кнопки та вирівнювання */
+.btn {
+  display: inline-flex;
+  align-items: center;      /* Вирівнює картинку і текст по вертикалі */
+  gap: 10px;                /* Відступ між картинкою і текстом */
+  padding: 10px 20px;       /* Внутрішні відступи кнопки */
+  margin: 0 8px;            /* Відступи між самими кнопками */
+  font-size: 16px;
+  font-weight: 600;
+  color: navy;
+
+  background-color: lightblue;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn-reset {
+}
+
+/* Розмір і анімація картинки */
+.btn img {
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s ease;
+}
+
+/* Анімація тексту */
+.btn span {
+  transition: transform 0.3s ease;
+}
+
+/* --- Ефекти при наведенні (hover) --- */
+.btn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px); /* Кнопка трохи піднімається */
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.3);
+  color: #ffffff;
+}
+
+.btn-reset:hover {
+  background-color: #1d4ed8;
+  box-shadow: 0 6px 14px rgba(71, 85, 105, 0.3);
+}
+
+/* Окремий рух картинки при наведенні на кнопку */
+.btn:hover img {
+  transform: scale(1.15) rotate(-8deg); /* Збільшення та легкий нахил іконки */
+}
+
+/* Окремий зсув тексту при наведенні на кнопку */
+.btn:hover span {
+  transform: translateX(3px); /* Текст трохи зсувається вправо */
+}
+
+/* Ефект натискання */
+.btn:active {
+  transform: translateY(0);
+}
