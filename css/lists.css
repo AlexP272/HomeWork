@@ -95,7 +95,7 @@ dl{
     width: 20px;      /* ширина маркера */
     height: 20px;     /* висота маркера */
 
-    background-image: url("images/img_li.png");
+    background-image: url("../images/img_li.png");
     background-size: contain;
     background-repeat: no-repeat;
 }

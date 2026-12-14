@@ -23,7 +23,7 @@ tr:hover{
 
 }
 td:hover{
-    background-image: url("rainbow.gif");
+    background-image: url("../images/rainbow.gif");
     font-weight: bold;
     text-align: center;
     text-transform: uppercase;
